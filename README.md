@@ -10,6 +10,7 @@
 </a>
 
 <!--BIO_START-->
+<br/>
 <!--BIO_END-->
 
 <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="34" alt="rocket" />
@@ -84,7 +85,14 @@
 <td><b>Most used<br/><sub>(auto-detected)</sub></b></td>
 <td>
 <!--TOPLANGS_START-->
-<sub>detected on first run…</sub>
+<img src="https://img.shields.io/badge/Java-0d1117?style=for-the-badge&logo=openjdk&logoColor=00F7FF" />
+<img src="https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=00F7FF" />
+<img src="https://img.shields.io/badge/HTML-0d1117?style=for-the-badge&logo=html5&logoColor=00F7FF" />
+<img src="https://img.shields.io/badge/C%2B%2B-0d1117?style=for-the-badge&logo=cplusplus&logoColor=00F7FF" />
+<img src="https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=00F7FF" />
+<img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=00F7FF" />
+<img src="https://img.shields.io/badge/C%23-0d1117?style=for-the-badge&logo=csharp&logoColor=00F7FF" />
+<img src="https://img.shields.io/badge/CSS-0d1117?style=for-the-badge&logo=css3&logoColor=00F7FF" />
 <!--TOPLANGS_END-->
 </td>
 </tr>
@@ -97,7 +105,12 @@
 <!--PROJECTS_START-->
 | Project | What it is | Stack | Stars | Last push |
 | --- | --- | --- | :---: | --- |
-| [PresenTrack](https://github.com/abidsejan/PresenTrack) | Java GUI based Student Attendance System | Java | 0 | — |
+| [CampusRadarBD](https://github.com/abidsejan/CampusRadarBD) | CampusRadar BD is a web platform that brings university events and student opportunities in Bangladesh into o… | HTML | 0 | 23 Nov 2026 |
+| [WebTech-Y-24-58096-2](https://github.com/abidsejan/WebTech-Y-24-58096-2) | null | HTML | 0 | 17 Nov 2026 |
+| [PahelaBaishakhVillage](https://github.com/abidsejan/PahelaBaishakhVillage) | A Computer Graphics project depicting the celebration of Pahela Baishakh in a Bengali village through five Op… | C++ | 0 | 14 Sept 2026 |
+| [QRStudio](https://github.com/abidsejan/QRStudio) · [live ↗](https://qrstudio-sepia.vercel.app) | QR Studio is a branded QR code generator to turn any link into a branded QR code with your own logo — pick a … | TypeScript | 0 | 25 Aug 2026 |
+| [BookMyChef](https://github.com/abidsejan/BookMyChef) | null | C# | 0 | 23 Jun 2026 |
+| [QuizFlow](https://github.com/abidsejan/QuizFlow) | A lightweight, password-protected quiz platform with auto-grading, image support, and real-time analytics. | JavaScript | 0 | 19 Jun 2026 |
 <!--PROJECTS_END-->
 
 <!--OSS_START-->
@@ -110,14 +123,19 @@
 <!--STATS_START-->
 | Public repos | Stars earned | Forks | Followers | Commits (12 mo) | Contributions (12 mo) | On GitHub since |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **24** | **—** | **—** | **3** | **—** | **—** | **—** |
+| **24** | **0** | **0** | **3** | **86** | **104** | **2025** |
 <!--STATS_END-->
 
 **Where the bytes go** — aggregated across my most recently pushed public repos:
 
 <!--LANGS_START-->
 ```text
-detected on first run…
+Java        ████░░░░░░░░░░░░░░░░   20.6%
+TypeScript  ████░░░░░░░░░░░░░░░░   19.2%
+HTML        ███░░░░░░░░░░░░░░░░░   13.5%
+C++         ███░░░░░░░░░░░░░░░░░   13.1%
+JavaScript  ██░░░░░░░░░░░░░░░░░░   12.2%
+Python      ██░░░░░░░░░░░░░░░░░░    8.8%
 ```
 <!--LANGS_END-->
 
@@ -142,7 +160,10 @@ detected on first run…
 
 <!--ACTIVITY_START-->
 ```text
-> waiting for first auto-refresh…
+> 21 Nov  ·  created branch nuha-backup → abidsejan/CampusRadarBD
+> 21 Nov  ·  pushed 1 commit → abidsejan/CampusRadarBD
+> 22 Nov  ·  pushed 1 commit → abidsejan/CampusRadarBD
+> 21 Nov  ·  created branch nishad-backup → abidsejan/CampusRadarBD
 ```
 <!--ACTIVITY_END-->
 
@@ -171,7 +192,7 @@ A GitHub Action runs `scripts/update-readme.mjs` **every 6 hours** (and on every
 <br/>
 
 <!--UPDATED_START-->
-⚡ Auto-refreshed by a GitHub Action — last run pending.
+⚡ Auto-refreshed by a GitHub Action — last run 28 Nov 2026 (Asia/Dhaka).
 <!--UPDATED_END-->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:0d1117,100:00F7FF&section=footer&reversal=true" width="100%" alt="footer" />
