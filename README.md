@@ -10,6 +10,7 @@
 </a>
 
 <!--BIO_START-->
+<br/>
 <!--BIO_END-->
 
 <img src="assets/icons-row.svg" width="430" alt="rocket, bolt, laptop, sparkles, flame" />
@@ -70,7 +71,12 @@ I'm a software engineer who builds **SaaS applications and startup products** �
 <!--PROJECTS_START-->
 | Project | What it is | Stack | Stars | Last push |
 | --- | --- | --- | :---: | --- |
-| [PresenTrack](https://github.com/abidsejan/PresenTrack) | Java GUI based Student Attendance System | Java | 0 | — |
+| [CampusRadarBD](https://github.com/abidsejan/CampusRadarBD) | CampusRadar BD is a web platform that brings university events and student opportunities in Bangladesh into o… | HTML | 0 | 23 Nov 2026 |
+| [WebTech-Y-24-58096-2](https://github.com/abidsejan/WebTech-Y-24-58096-2) | null | HTML | 0 | 17 Nov 2026 |
+| [PahelaBaishakhVillage](https://github.com/abidsejan/PahelaBaishakhVillage) | A Computer Graphics project depicting the celebration of Pahela Baishakh in a Bengali village through five Op… | C++ | 0 | 14 Sept 2026 |
+| [QRStudio](https://github.com/abidsejan/QRStudio) · [live ↗](https://qrstudio-sepia.vercel.app) | QR Studio is a branded QR code generator to turn any link into a branded QR code with your own logo — pick a … | TypeScript | 0 | 25 Aug 2026 |
+| [BookMyChef](https://github.com/abidsejan/BookMyChef) | null | C# | 0 | 23 Jun 2026 |
+| [QuizFlow](https://github.com/abidsejan/QuizFlow) | A lightweight, password-protected quiz platform with auto-grading, image support, and real-time analytics. | JavaScript | 0 | 19 Jun 2026 |
 <!--PROJECTS_END-->
 
 <!--OSS_START-->
@@ -83,20 +89,20 @@ I'm a software engineer who builds **SaaS applications and startup products** �
 <!--STATS_START-->
 | Public repos | Stars earned | Forks | Followers | Commits (12 mo) | Contributions (12 mo) | On GitHub since |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **24** | **—** | **—** | **3** | **—** | **—** | **—** |
+| **24** | **0** | **0** | **3** | **86** | **104** | **2025** |
 <!--STATS_END-->
 
 **Where the bytes go** — aggregated across my most recently pushed public repos:
 
 <!--LANGS_START-->
 <div align="center">
-<img src="assets/languages.svg" width="100%" alt="Top languages" />
+<img src="https://raw.githubusercontent.com/abidsejan/abidsejan/main/assets/languages.svg?v=a6eff2f5" width="100%" alt="Top languages by bytes" />
 </div>
 <!--LANGS_END-->
 
 <!--GRAPH_START-->
 <div align="center">
-<img src="assets/activity.svg" width="100%" alt="Contribution activity" />
+<img src="https://raw.githubusercontent.com/abidsejan/abidsejan/main/assets/activity.svg?v=79f1c6ea" width="100%" alt="Contribution activity" />
 </div>
 <!--GRAPH_END-->
 
@@ -117,7 +123,10 @@ I'm a software engineer who builds **SaaS applications and startup products** �
 
 <!--ACTIVITY_START-->
 ```text
-> waiting for first auto-refresh…
+> 21 Nov  ·  created branch nuha-backup → abidsejan/CampusRadarBD
+> 21 Nov  ·  pushed 1 commit → abidsejan/CampusRadarBD
+> 22 Nov  ·  pushed 1 commit → abidsejan/CampusRadarBD
+> 21 Nov  ·  created branch nishad-backup → abidsejan/CampusRadarBD
 ```
 <!--ACTIVITY_END-->
 
@@ -147,7 +156,7 @@ A GitHub Action runs `scripts/update-readme.mjs` **every 6 hours** (and on every
 <br/>
 
 <!--UPDATED_START-->
-⚡ Auto-refreshed by a GitHub Action — last run pending.
+⚡ Auto-refreshed by a GitHub Action — last run 28 Nov 2026 (Asia/Dhaka).
 <!--UPDATED_END-->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:0d1117,100:00F7FF&section=footer&reversal=true" width="100%" alt="footer" />
