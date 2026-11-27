@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="64" viewBox="0 0 900 64" role="img" aria-label="By the numbers">
+<title>By the numbers</title>
+<defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="0"><stop offset="0" class="s0"/><stop offset=".5" class="s1"/><stop offset="1" class="s0"/></linearGradient></defs>
+<style>
+:root{--a:#00F7FF;--t:#e6edf3}
+@media (prefers-color-scheme: light){:root{--a:#0e7490;--t:#1f2328}}
+.s0{stop-color:var(--a);stop-opacity:0}.s1{stop-color:var(--a);stop-opacity:1}
+.ic{fill:none;stroke:var(--a);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.d{stroke-dasharray:1;animation:draw 1.4s cubic-bezier(.65,0,.35,1) .15s both}
+.glow{animation:glow 3s ease-in-out 1.6s infinite alternate}
+.tx{font:700 28px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:var(--a);letter-spacing:.2px;animation:slide .8s cubic-bezier(.2,.8,.2,1) .25s both}
+.base{fill:var(--a);opacity:.2}
+.sw{fill:url(#g);animation:sweep 4.8s linear 1s infinite}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes slide{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:none}}
+@keyframes glow{from{filter:drop-shadow(0 0 1px var(--a))}to{filter:drop-shadow(0 0 6px var(--a))}}
+@keyframes sweep{from{transform:translateX(-180px)}to{transform:translateX(900px)}}
+</style>
+<g class="glow" transform="translate(4 9) scale(1.75)"><g class="ic">
+  <path pathLength="1" class="d" d="M3 3v16a2 2 0 0 0 2 2h16" />
+  <path pathLength="1" class="d" d="M18 17V9" />
+  <path pathLength="1" class="d" d="M13 17V5" />
+  <path pathLength="1" class="d" d="M8 17v-3" />
+</g></g>
+<text class="tx" x="58" y="39">By the numbers</text>
+<rect class="base" x="0" y="60" width="900" height="1.5" rx=".75"/>
+<rect class="sw" x="0" y="59.25" width="180" height="3"/>
+</svg>
