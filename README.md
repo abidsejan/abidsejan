@@ -89,7 +89,7 @@ I'm a software engineer who builds **SaaS applications and startup products** â€
 <!--STATS_START-->
 | Public repos | Stars earned | Forks | Followers | Commits (12 mo) | Contributions (12 mo) | On GitHub since |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **24** | **0** | **0** | **3** | **86** | **104** | **2025** |
+| **24** | **0** | **0** | **3** | **89** | **107** | **2025** |
 <!--STATS_END-->
 
 **Where the bytes go** â€” aggregated across my most recently pushed public repos:
@@ -102,7 +102,7 @@ I'm a software engineer who builds **SaaS applications and startup products** â€
 
 <!--GRAPH_START-->
 <div align="center">
-<img src="https://raw.githubusercontent.com/abidsejan/abidsejan/main/assets/activity.svg?v=79f1c6ea" width="100%" alt="Contribution activity" />
+<img src="https://raw.githubusercontent.com/abidsejan/abidsejan/main/assets/activity.svg?v=b78538df" width="100%" alt="Contribution activity" />
 </div>
 <!--GRAPH_END-->
 
