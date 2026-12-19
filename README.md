@@ -71,12 +71,12 @@ I'm a software engineer who builds **SaaS applications and startup products** �
 <!--PROJECTS_START-->
 | Project | What it is | Stack | Stars | Last push |
 | --- | --- | --- | :---: | --- |
+| [kepler-koi-screening](https://github.com/abidsejan/kepler-koi-screening) | null | TeX | 0 | 19 Dec 2026 |
 | [CampusRadarBD](https://github.com/abidsejan/CampusRadarBD) | CampusRadar BD is a web platform that brings university events and student opportunities in Bangladesh into o… | HTML | 0 | 23 Nov 2026 |
 | [WebTech-Y-24-58096-2](https://github.com/abidsejan/WebTech-Y-24-58096-2) | null | HTML | 0 | 17 Nov 2026 |
 | [PahelaBaishakhVillage](https://github.com/abidsejan/PahelaBaishakhVillage) | A Computer Graphics project depicting the celebration of Pahela Baishakh in a Bengali village through five Op… | C++ | 0 | 14 Sept 2026 |
 | [QRStudio](https://github.com/abidsejan/QRStudio) · [live ↗](https://qrstudio-sepia.vercel.app) | QR Studio is a branded QR code generator to turn any link into a branded QR code with your own logo — pick a … | TypeScript | 0 | 25 Aug 2026 |
 | [BookMyChef](https://github.com/abidsejan/BookMyChef) | null | C# | 0 | 23 Jun 2026 |
-| [QuizFlow](https://github.com/abidsejan/QuizFlow) | A lightweight, password-protected quiz platform with auto-grading, image support, and real-time analytics. | JavaScript | 0 | 19 Jun 2026 |
 <!--PROJECTS_END-->
 
 <!--OSS_START-->
@@ -89,20 +89,20 @@ I'm a software engineer who builds **SaaS applications and startup products** �
 <!--STATS_START-->
 | Public repos | Stars earned | Forks | Followers | Commits (12 mo) | Contributions (12 mo) | On GitHub since |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **24** | **0** | **0** | **3** | **89** | **107** | **2025** |
+| **25** | **0** | **0** | **3** | **90** | **109** | **2025** |
 <!--STATS_END-->
 
 **Where the bytes go** — aggregated across my most recently pushed public repos:
 
 <!--LANGS_START-->
 <div align="center">
-<img src="https://raw.githubusercontent.com/abidsejan/abidsejan/main/assets/languages.svg?v=a6eff2f5" width="100%" alt="Top languages by bytes" />
+<img src="https://raw.githubusercontent.com/abidsejan/abidsejan/main/assets/languages.svg?v=9ea6f097" width="100%" alt="Top languages by bytes" />
 </div>
 <!--LANGS_END-->
 
 <!--GRAPH_START-->
 <div align="center">
-<img src="https://raw.githubusercontent.com/abidsejan/abidsejan/main/assets/activity.svg?v=30466c57" width="100%" alt="Contribution activity" />
+<img src="https://raw.githubusercontent.com/abidsejan/abidsejan/main/assets/activity.svg?v=129fd4ee" width="100%" alt="Contribution activity" />
 </div>
 <!--GRAPH_END-->
 
