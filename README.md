@@ -127,7 +127,6 @@ I'm a software engineer who builds **SaaS applications and startup products** �
 > 21 Nov  ·  created branch nuha-backup → abidsejan/CampusRadarBD
 > 21 Nov  ·  pushed 1 commit → abidsejan/CampusRadarBD
 > 22 Nov  ·  pushed 1 commit → abidsejan/CampusRadarBD
-> 21 Nov  ·  created branch nishad-backup → abidsejan/CampusRadarBD
 ```
 <!--ACTIVITY_END-->
 
