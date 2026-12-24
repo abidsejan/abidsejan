@@ -124,7 +124,6 @@ I'm a software engineer who builds **SaaS applications and startup products** �
 <!--ACTIVITY_START-->
 ```text
 > 19 Dec  ·  created branch main → abidsejan/kepler-koi-screening
-> 21 Nov  ·  created branch nuha-backup → abidsejan/CampusRadarBD
 ```
 <!--ACTIVITY_END-->
 
