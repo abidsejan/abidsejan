@@ -71,8 +71,8 @@ I'm a software engineer who builds **SaaS applications and startup products** �
 <!--PROJECTS_START-->
 | Project | What it is | Stack | Stars | Last push |
 | --- | --- | --- | :---: | --- |
+| [CampusRadarBD](https://github.com/abidsejan/CampusRadarBD) | CampusRadar BD is a web platform that brings university events and student opportunities in Bangladesh into o… | HTML | 0 | 29 Dec 2026 |
 | [kepler-koi-screening](https://github.com/abidsejan/kepler-koi-screening) | null | TeX | 0 | 19 Dec 2026 |
-| [CampusRadarBD](https://github.com/abidsejan/CampusRadarBD) | CampusRadar BD is a web platform that brings university events and student opportunities in Bangladesh into o… | HTML | 0 | 23 Nov 2026 |
 | [WebTech-Y-24-58096-2](https://github.com/abidsejan/WebTech-Y-24-58096-2) | null | HTML | 0 | 17 Nov 2026 |
 | [PahelaBaishakhVillage](https://github.com/abidsejan/PahelaBaishakhVillage) | A Computer Graphics project depicting the celebration of Pahela Baishakh in a Bengali village through five Op… | C++ | 0 | 14 Sept 2026 |
 | [QRStudio](https://github.com/abidsejan/QRStudio) · [live ↗](https://qrstudio-sepia.vercel.app) | QR Studio is a branded QR code generator to turn any link into a branded QR code with your own logo — pick a … | TypeScript | 0 | 25 Aug 2026 |
@@ -123,6 +123,7 @@ I'm a software engineer who builds **SaaS applications and startup products** �
 
 <!--ACTIVITY_START-->
 ```text
+> 29 Dec  ·  pushed 1 commit → abidsejan/CampusRadarBD
 > 19 Dec  ·  created branch main → abidsejan/kepler-koi-screening
 ```
 <!--ACTIVITY_END-->
